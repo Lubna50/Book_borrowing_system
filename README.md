@@ -4,8 +4,12 @@ It aims to make the book borrowing process easier and faster for students by all
 Library staff can manage book information, monitor book availability, and confirm returned books.
 
 ## Team members:
-## Lubna Mohammed Al-Qahtani.
-## Maryam Saleh Babqi.
-## Alafraa Ahmad Rajab.
-## Leen Saad Al-Sharidah.
-## Seba Ahmad Aljuhani.
+Lubna Mohammed Al-Qahtani.
+
+Maryam Saleh Babqi.
+
+Alafraa Ahmad Rajab.
+
+Leen Saad Al-Sharidah.
+
+Seba Ahmad Aljuhani.
